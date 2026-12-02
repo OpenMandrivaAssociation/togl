@@ -4,7 +4,7 @@
 Name:		togl
 Group:		Sciences/Other
 Version:	2.0
-Release:	5
+Release:	6
 Summary:	Togl - a Tk OpenGL widget
 License:	BSD like
 URL:		https://togl.sourceforge.net/index.html
