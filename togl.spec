@@ -51,7 +51,7 @@ Benjamin Bederson (bedersonATcsDOTumdDOTedu), and Greg Couch
 %prep
 %setup -q -n Togl%{version} -a 1
 
-%patch0 -p1
+%patch 0 -p1
 
 #-----------------------------------------------------------------------
 %build
